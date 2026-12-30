@@ -22,7 +22,7 @@ avatar_image: /img/Professional_Photo Cropped.jpg
 
 #-------------------------------
 # Contact links
-linkedln: "www.linkedin.com/in/harry-sherratt-321080159" # Add your linkedln handle
+linkedln: "https://www.linkedin.com/in/harry-sherratt-321080159" # Add your linkedln handle
 github: "https://github.com/hs6508976"  # Add your github handle
 
 paginate: 6
